@@ -13,10 +13,11 @@
 
 ## 📸 Capturas de Tela
 
-<div align="center">
-  <img src="docs/screenshots/dashboard.png" alt="Dashboard" width="400"/>
-  <img src="docs/screenshots/login.png" alt="Login" width="400"/>
-</div>
+*As capturas de tela serão adicionadas em breve...*
+
+- **Dashboard**: Interface principal com tabela de usuários e grupos
+- **Login**: Tela de autenticação com JWT
+- **Documentação**: Swagger UI interativo
 
 ## ✨ Funcionalidades
 
